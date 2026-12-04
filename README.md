@@ -18,7 +18,6 @@ I build statistical models on large, messy, multi-source data and turn them into
 | [big-trees-gedi-hdr](https://github.com/tfbohner/big-trees-gedi-hdr) | Which forests are most at risk from future drought, using NASA GEDI lidar and emissions-scenario projections | R, HPC |
 | [Nonstationary state-space models](https://doi.org/10.5066/P14CU78E) (USGS release) | Detects shifts in population trends from unreplicated monitoring counts | R, JAGS |
 | [western-tree-distributions-fia](https://github.com/tfbohner/western-tree-distributions-fia) | Where ~60 western tree species are found vs. where they perform best, from ~580,000 inventoried trees | R, Stan, brms |
-| Coors Field pitch movement *(in progress)* | How Denver's altitude changes pitch movement, by pitcher and pitch type | SQL, DuckDB, brms |
 
 **Interactive apps:** [tree-ring detrending](https://tfbohner.shinyapps.io/ShinyDetrending/) · [drought selection](https://tfbohner.shinyapps.io/DroughtSelection/) · [growth–climate](https://tfbohner.shinyapps.io/GrowthClimate/)
 
